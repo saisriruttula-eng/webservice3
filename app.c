@@ -1,4 +1,0 @@
-main()
-{
-printf("Happy NewYear");
-}
