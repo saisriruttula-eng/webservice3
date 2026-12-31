@@ -1,0 +1,4 @@
+main()
+{
+printf("Happy NewYear");
+}
